@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Sri Lanka – An Immersive Travel Journey</title>
+    <meta name="description" content="Discover the pearl of the Indian Ocean through an immersive digital experience" />
+    <meta property="og:image" content="https://images.pexels.com/photos/10498012/pexels-photo-10498012.jpeg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="page-loader">
+        <div class="loader-content">
+            <div class="loader-logo">SRI LANKA</div>
+            <div class="loader-bar"></div>
+            <p class="loader-text">Loading journey...</p>
+        </div>
+    </div>
+
+    <div id="custom-cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <div id="scroll-progress"></div>
+
+    <header class="main-header">
+        <nav class="navbar">
+            <div class="nav-logo">SRI LANKA</div>
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#story" class="nav-link">Story</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#culture" class="nav-link">Culture</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-btn" aria-label="Toggle theme">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero-section">
+            <video class="hero-video" autoplay muted loop playsinline>
+                <source src="assets/srilanka.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-line">EXPLORE</span>
+                    <span class="hero-line">SRI LANKA</span>
+                </h1>
+                <p class="hero-subtitle">The Pearl of the Indian Ocean Awaits</p>
+                <button class="hero-cta">Begin Your Journey</button>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <section id="story" class="story-section">
+            <div class="container">
+                <article class="story-content">
+                    <h2 class="section-title reveal-text">A Land of Wonder</h2>
+                    <div class="story-text">
+                        <p class="reveal-text">Sri Lanka, an island nation floating in the turquoise waters of the Indian Ocean, is where ancient history meets untouched nature. From misty mountains to golden beaches, from sacred temples to wild safaris—this is a destination that awakens every sense.</p>
+                        <p class="reveal-text">Here, elephants roam freely through lush jungles, tea plantations carpet rolling hills in emerald green, and centuries-old traditions live on in vibrant festivals and exquisite cuisine. Every corner of this island tells a story, and every moment becomes a memory.</p>
+                        <p class="reveal-text">This is not just a destination. This is an experience that stays with you forever.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="destinations" class="destinations-section">
+            <div class="container">
+                <h2 class="section-title">Iconic Destinations</h2>
+                <p class="section-subtitle">Click each destination to explore</p>
+                <div class="destinations-grid">
+                    <article class="destination-card" data-destination="sigiriya">
+                        <div class="card-image">
+                            <img src="assets/sigiriya.jpg" alt="Sigiriya Rock Fortress" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">SIGIRIYA</h3>
+                            <p class="card-desc">Ancient Rock Fortress</p>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="explore-btn">EXPLORE</span>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-destination="ella">
+                        <div class="card-image">
+                            <img src="assets/ella.webp" alt="Ella Nine Arch Bridge" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">ELLA</h3>
+                            <p class="card-desc">Mountain Paradise</p>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="explore-btn">EXPLORE</span>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-destination="galle">
+                        <div class="card-image">
+                            <img src="assets/galle.webp" alt="Galle Fort" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">GALLE FORT</h3>
+                            <p class="card-desc">Colonial Heritage</p>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="explore-btn">EXPLORE</span>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-destination="kandy">
+                        <div class="card-image">
+                            <img src="assets/kandy.jpg" alt="Temple of the Tooth Kandy" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">KANDY</h3>
+                            <p class="card-desc">Cultural Capital</p>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="explore-btn">EXPLORE</span>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-destination="nuwara">
+                        <div class="card-image">
+                            <img src="assets/nuwara-eliya.webp" alt="Nuwara Eliya Tea Plantations" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">NUWARA ELIYA</h3>
+                            <p class="card-desc">Tea Country</p>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="explore-btn">EXPLORE</span>
+                        </div>
+                    </article>
+
+                    <article class="destination-card" data-destination="yala">
+                        <div class="card-image">
+                            <img src="assets/yala.webp" alt="Yala National Park Leopard" loading="lazy">
+                        </div>
+                        <div class="card-content">
+                            <h3 class="card-title">YALA</h3>
+                            <p class="card-desc">Wildlife Safari</p>
+                        </div>
+                        <div class="card-overlay">
+                            <span class="explore-btn">EXPLORE</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="highlights" class="highlights-section">
+            <div class="container">
+                <h2 class="section-title">By The Numbers</h2>
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <div class="highlight-number" data-target="8">0</div>
+                        <p class="highlight-label">UNESCO Heritage Sites</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number" data-target="103">0</div>
+                        <p class="highlight-label">Pristine Beaches</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number" data-target="22">0</div>
+                        <p class="highlight-label">National Parks</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-number" data-target="2500">0</div>
+                        <p class="highlight-label">Years of History</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="culture" class="culture-section">
+            <div class="container">
+                <h2 class="section-title">Culture & Cuisine</h2>
+                <p class="section-subtitle">Traditions that taste like home</p>
+                <div class="culture-slider">
+                    <button class="slider-btn prev-btn" aria-label="Previous">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="slider-container">
+                        <div class="slider-track">
+                            <div class="culture-slide">
+                                <img src="assets/rice.avif" alt="Sri Lankan Rice and Curry" loading="lazy">
+                                <div class="slide-caption">Rice & Curry</div>
+                            </div>
+                            <div class="culture-slide">
+                                <img src="assets/esala.jpg" alt="Kandy Esala Perahera Festival" loading="lazy">
+                                <div class="slide-caption">Esala Perahera Festival</div>
+                            </div>
+                            <div class="culture-slide">
+                                <img src="assets/dance.webp" alt="Traditional Sri Lankan Dance" loading="lazy">
+                                <div class="slide-caption">Traditional Dance</div>
+                            </div>
+                            <div class="culture-slide">
+                                <img src="assets/tea.webp" alt="Ceylon Tea" loading="lazy">
+                                <div class="slide-caption">World-Famous Ceylon Tea</div>
+                            </div>
+                            <div class="culture-slide">
+                                <img src="assets/string-hopper.webp" alt="String Hoppers" loading="lazy">
+                                <div class="slide-caption">String Hoppers</div>
+                            </div>
+                            <div class="culture-slide">
+                                <img src="assets/sacred.webp" alt="Buddhist Temple" loading="lazy">
+                                <div class="slide-caption">Sacred Temples</div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="slider-btn next-btn" aria-label="Next">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+     <section id="video-experience" class="video-section">
+            <div class="container">
+                <h2 class="section-title">The Sri Lankan Experience</h2>
+                <div class="video-wrapper">
+                    <video id="experience-video" class="experience-video" controls poster="https://images.pexels.com/photos/10498012/pexels-photo-10498012.jpeg?auto=compress&cs=tinysrgb&w=1200">
+                        <source src="assets/srilanka.mp4" type="video/mp4">
+                    </video>
+                    <button id="video-play-btn" class="video-play-btn">
+                        <svg width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
+                            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <div class="container-full">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">Moments frozen in time</p>
+                <div class="gallery-slider">
+                    <div class="gallery-track">
+                        <div class="gallery-slide">
+                            <img src="assets/sigiriya.jpg" alt="Sigiriya at sunset" loading="lazy">
+                        </div>
+                        <div class="gallery-slide">
+                            <img src="assets/ella.webp" alt="Nine Arch Bridge" loading="lazy">
+                        </div>
+                        <div class="gallery-slide">
+                            <img src="assets/nuwara-eliya.webp" alt="Tea plantation worker" loading="lazy">
+                        </div>
+                        <div class="gallery-slide">
+                            <img src="assets/yala.webp" alt="Leopard in Yala" loading="lazy">
+                        </div>
+                        <div class="gallery-slide">
+                            <img src="assets/galle.webp" alt="Galle Fort lighthouse" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-controls">
+                        <button class="gallery-btn gallery-prev" aria-label="Previous image">‹</button>
+                        <div class="gallery-dots"></div>
+                        <button class="gallery-btn gallery-next" aria-label="Next image">›</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>SRI LANKA</h3>
+                    <p>The Pearl of the Indian Ocean</p>
+                </div>
+                <div class="footer-info">
+                    <p class="footer-year">2025</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Experience Sri Lanka. Crafted with passion for exploration.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="destination-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Close modal">&times;</button>
+            <div class="modal-body">
+                <div class="modal-media">
+                    <img src="" alt="" id="modal-image">
+                </div>
+                <div class="modal-info">
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-description"></p>
+                    <h3>Experiences</h3>
+                    <ul id="modal-experiences"></ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
